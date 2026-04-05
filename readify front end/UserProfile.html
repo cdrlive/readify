@@ -1,0 +1,70 @@
+<html>
+
+<head>
+    <title>Readify</title>
+    <link rel="stylesheet" href="main.css">
+    <!-- favicon (icon sa tab) -->
+    <link rel="icon" type="image/png" href="Logo.png">
+    <!-- google font : Fira Code-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
+    <!-- google font : poppins -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- google font : quicksand -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <nav id="sidebar">
+        <button onclick="toggleSidebar()" id="toggleSidebar"><img id="menuIcon" class="menuic" src="Assets/cross.png"></button>
+
+        <ul class="sidebartop">
+            <li><a href=""><img class="menuic" src="Assets/Rewards.png"><span>Rewards</span></a></li>
+            <li id="account"><a href="UserProfile.html"><img class="menuic"
+                        src="Assets/User Light.png"><span>Account</span></a></li>
+            <li><a href=""><img class="menuic" src="Assets/Home.png"><span>Home</span></a></li>
+            <li><a href=""><img class="menuic" src="Assets/Schedule.png"><span>Schedule</span></a></li>
+            <li><a href=""><img class="menuic" src="Assets/Leaderboard.png"><span>Leaderboard</span></a></li>
+        </ul>
+
+        <ul class="sidebarbot">
+            <li><a href=""><img class="menuic" src="Assets/Settings.png"><span>Settings</span></a></li>
+            <li><a href=""><img class="menuic" src="Assets/Exit.png"><span>Sign Out</span></a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="subcontainer">
+                <img class="pfp" src="">
+                <div class="text">
+                    <h1>basta pangalan</h1>
+                    <p>ID user0123456789</p>
+                    <p>biot</p>
+                    <button class="btn"><a href="UserProfileEdit.html">Edit Profile</a></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const menuIcon = document.getElementById('menuIcon');
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('close');
+
+            if (sidebar.classList.contains('close')) {
+                menuIcon.src = "Assets/menu.png"; // hamburger icon
+            } else {
+                menuIcon.src = "Assets/cross.png"; // cross icon
+            }
+        }
+    </script>
+</body>
+
+</html>

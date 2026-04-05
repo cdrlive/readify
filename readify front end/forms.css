@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('Assets/Readify\ Background\ Dark.png');
+    font-family: "Fira Code", monospace;
+    height: 100%;
+}
+
+.main {
+    margin-top: 20px;
+    min-height: 100vh;
+    min-width: 100%;
+    background-color: #fdf4df;
+    border-radius: 50px 50px 0 0;
+    padding: 0px 5%;
+}
+
+h2,
+h5 {
+    margin-top: 10px;
+    color: 250d57;
+}
+
+/* ICONS / SINGLE ITEMS */
+.useric {
+    width: 5%;
+    max-width: 30px;
+    min-width: 30px;
+    margin-top: 50px;
+}
+
+.showic {
+    width: 20px;
+    height: auto;
+    margin: 0, 10px;
+    cursor: pointer;
+}
+
+.logo {
+    width: 15%;
+    max-width: 100px;
+    min-width: 70px;
+    margin-top: 20px;
+}
+
+.email {
+    background-image: url('Assets/Email.png');
+}
+
+.password {
+    background-image: url('Assets/Password.png');
+}
+
+.name, .username {
+    background-image: url('Assets/Name.png');
+}
+
+/* RESPONSIVE */
+@media only screen and (max-width: 370px) {
+    .input-container {
+        .input-container {
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+        }
+
+    }
+
+    input,
+    button {
+        width: 100%;
+        padding: 12px 40px 12px 12px;
+        font-size: 14px;
+    }
+
+    .input-container {
+        max-width: 100%;
+    }
+
+    input,
+    button {
+        font-size: 14px;
+        padding: 10px 30px 10px 10px;
+    }
+}
+
+/* GROUPED ITEMS */
+form {
+    margin-top: 20px;
+}
+
+.blank {
+    width: 20px;
+    height: auto;
+    margin-left: 10px;
+    opacity: 0;
+}
+
+input {
+    background-color: white;
+    width: 100%;
+    padding: 18px 35px 18px 50px;
+    box-sizing: border-box;
+}
+
+input::placeholder,
+.cta {
+    color: #f5b351;
+    text-decoration: none;
+}
+
+.input-container img {
+    position: absolute;
+    right: 10px;
+    top: 60%;
+    transform: translateY(-50%);
+    width: 20px;
+    cursor: pointer;
+}
+
+.input-container {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+button {
+    background-color: #250d57;
+    padding: 18px 50px;
+    color: white;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+input,
+button,
+table {
+    min-width: 25%;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    background-position: 15px 17px;
+    background-repeat: no-repeat;
+    background-size: 20px;
+    margin-top: 10px;
+}

@@ -1,0 +1,69 @@
+<html>
+
+<head>
+    <title>Readify</title>
+    <link rel="stylesheet" href="forms.css">
+    <!-- favicon (icon sa tab) -->
+    <link rel="icon" type="image/png" href="Logo.png">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <center>
+        <img class="logo" src="Assets/Logo.png">
+        <h1 style="color:white; margin: 0;">Welcome!</h1>
+        <div class="main">
+            <div class="content">
+                <img class="useric" src="Assets/User.png">
+                <h2>Log In</h2>
+                <form>
+                    <!-- Email -->
+                    <div class="input-container">
+                        <input class="email" type="text" name="email" placeholder="Email" required>
+                        <img class="blank">
+                    </div>
+
+                    <!-- Password -->
+                    <div class="input-container">
+                        <input class="password" type="password" name="password" id="Password" placeholder="Password"
+                            required>
+                        <img class="showic" src="Assets/Show.png" onclick="myFunction()">
+                    </div>
+                    <table style="text-align: right">
+                        <tr>
+                            <td></td>
+                            <td>
+                                <h5 style="cursor: pointer;"><a href=""
+                                        style="color:250d57; text-decoration: none;">Forgot Password?</a></h5>
+                            </td>
+                        </tr>
+                    </table>
+                    <br>
+                    <button class="btnLogIn">Log In</button>
+                </form>
+                <br>
+                <h5>Don't have an account? <a href="C:\Users\Olive Santiago\Desktop\Readify v.1\signup.html" class="cta">Sign Up!</a></h5>
+            </div>
+        </div>
+    </center>
+
+    <script>
+        function myFunction() {
+            var x = document.getElementById("Password");
+            var icon = document.querySelector(".showic");
+            if (x.type === "password") {
+                x.type = "text";
+                icon.src = "Hide.png";
+            } else {
+                x.type = "password";
+                icon.src = "Show.png";
+            }
+        }
+    </script>
+</body>
+
+</html>

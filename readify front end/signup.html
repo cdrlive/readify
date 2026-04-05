@@ -1,0 +1,89 @@
+<html>
+
+<head>
+    <title>Readify</title>
+    <link rel="stylesheet" href="forms.css">
+    <!-- favicon (icon sa tab) -->
+    <link rel="icon" type="image/png" href="Logo.png">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <center>
+        <img class="logo" src="Assets/Logo.png">
+
+        <div class="main">
+            <div class="content">
+
+                <img class="useric" src="Assets/User.png">
+                <h2>Sign Up</h2>
+
+                <form>
+                    <!-- Email -->
+                    <div class="input-container">
+                        <input class="email" type="text" name="email" placeholder="Email" required>
+                        <img class="blank">
+                    </div>
+
+                    <!-- Username -->
+                    <div class="input-container">
+                        <input class="username" type="text" name="username" placeholder="Username" required>
+                        <img class="blank">
+                    </div>
+
+                    <!-- First Name -->
+                    <div class="input-container">
+                        <input class="name" type="text" name="fname" placeholder="First Name" required><img
+                            class="blank">
+                    </div>
+
+                    <!-- Last Name -->
+                    <div class="input-container">
+                        <input class="name" type="text" name="lname" placeholder="Last Name" required><img
+                            class="blank">
+                    </div>
+
+                    <!-- Password -->
+                    <div class="input-container">
+                        <input class="password" type="password" name="password" id="Password" placeholder="Password"
+                            required>
+                        <img class="showic" src="Assets/Show.png" onclick="togglePassword('Password', this)">
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="input-container">
+                        <input class="password" type="password" name="confirmPassword" id="ConPassword"
+                            placeholder="Confirm Password" required>
+                        <img class="showic" src="Assets/Show.png" onclick="togglePassword('ConPassword', this)">
+                    </div>
+
+                    <br><br>
+
+                    <button>Sign Up</button>
+                </form>
+
+                <br>
+                <h5>Already have an account? <a href="" class="cta">Log In!</a></h5>
+            </div>
+        </div>
+    </center>
+
+    <script>
+        function togglePassword(inputId, icon) {
+            var input = document.getElementById(inputId);
+            if (input.type === "password") {
+                input.type = "text";       // show password
+                icon.src = "Assets/Hide.png";     // switch icon
+            } else {
+                input.type = "password";   // hide password
+                icon.src = "Assets/Show.png";     // switch icon back
+            }
+        }
+    </script>
+</body>
+
+</html>
